@@ -1,0 +1,15 @@
+{
+  "name": "cifixie",
+  "version": "1.0.0",
+  "description": "My Resume",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cifixie/cifixie.git"
+  },
+  "scripts": {
+    "dev": "serve -s -p 3000 ./src"
+  },
+  "dependencies": {
+    "serve": "^14.2.6"
+  }
+}
